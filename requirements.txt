@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+langchain-core
+langchain-huggingface
+langchain-ollama
+langchain-text-splitters
+langchain-community==0.4.2
+faiss-cpu
+pypdf
+sentence-transformers

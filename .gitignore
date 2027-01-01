@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 uploads/
 .env
+*.env
+faiss_index/
+backend/faiss_index/
+backend/.faiss_index_tmp/
+tempCodeRunnerFile.py
+.vscode/
+*.log
